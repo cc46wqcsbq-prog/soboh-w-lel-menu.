@@ -1,0 +1,11 @@
+html
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>Soboh w Lel Menu</title>
+  </head>
+  <body>
+    <h1>Soboh w Lel Menu</h1>
+    <img src="menu.jpg" alt="Menu" width="100%">
+  </body>
+</html>
